@@ -10,9 +10,7 @@ It implements a complete end-to-end ELT pipeline using **DuckDB** as the local O
 
 * **Storage & Query Engine**: **DuckDB** (`ecommerce.db`) - extremely fast vectorized local columnar database.
 * **Transformation**: **dbt Core** (`dbt-duckdb` adapter) - modular SQL compiling, dependency graphs, and documentation.
-* **Orchestration**: **Apache Airflow & Astronomer Cosmos** - schedules the python ingestion and compiles dbt projects dynamically into Airflow tasks.
 * **Validation & Lineage**: **Bruin CLI** - fast validation of sql syntax, query rendering, and local connections.
-* **Reporting (BI)**: **Evidence.dev** - markdown-based static BI dashboard querying DuckDB natively.
 * **Formatting & Quality**: **SQLFluff** - SQL linter to enforce style guides.
 * **Package Management**: **uv** - Astral's lightning-fast Rust-based Python packaging tool.
 
@@ -23,7 +21,6 @@ It implements a complete end-to-end ELT pipeline using **DuckDB** as the local O
 ```
 
 ecommerce_pipeline/
-├── .env                        # Local environment variables (paths)
 ├── .gitignore                  # Git exclusions for db, target, logs
 ├── requirements.txt            # Python dependencies (dbt, duckdb, airflow, cosmos)
 ├── README.md                   # Project overview & documentation
@@ -39,7 +36,7 @@ ecommerce_pipeline/
 │       ├── intermediate/       # Intermediate views (payment and review rollups, joins)
 │       └── marts/              # Star Schema analytics tables (dim_ & fct_)
 └── ecommerce.db/  
-└── dashboard/                  # Evidence.dev Dashboard
+└── dashboard/                 
     
 ```
 ---
@@ -57,4 +54,4 @@ The pipeline maps the Olist database to a clean Star Schema:
 
 ## 🤝 Connect & Community
 
-* **Author**: [Nhi Nguyen](https://www.linkedin.com/in/nhinguyen/)
+* **Author**: [Nhi Nguyen]
