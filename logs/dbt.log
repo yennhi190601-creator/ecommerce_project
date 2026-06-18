@@ -1,0 +1,138 @@
+{"data":{"log_version":3,"version":"=2.0.0-preview.190"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.190","name":"MainReportVersion","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:34.449491Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:34.449881Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"debug","msg":"No platform credentials found, skipping remote license","name":"Generic","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:34.491862Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"debug","msg":"Requesting trial license from https://cloud.getdbt.com/api/private/trial-licenses/","name":"Generic","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:35.467742Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"debug","msg":"Trial license expired for this machine (403)","name":"Generic","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:36.243861Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"debug","msg":"Requesting trial license from https://cloud.getdbt.com/api/private/trial-licenses/","name":"Generic","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:36.394952Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"debug","msg":"Trial license expired for this machine (403)","name":"Generic","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:37.124685Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:37.132359Z"}}
+{"data":{"completed_at":"2026-06-18T03:48:37.296778Z","elapsed":2.8521082401275635,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019ed8d8-4bab-7bb0-9ae4-26a94cb18222","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [2.9s]","name":"CommandCompleted","pid":13280,"thread":"tokio-rt-worker","ts":"2026-06-18T03:48:37.301953Z"}}
+[0m11:33:03.579298 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E942EF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E5DF6D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223EB61BED0>]}
+
+
+============================== 11:33:03.697677 | fd07d39f-89a0-4361-9454-17b0e0734bb4 ==============================
+[0m11:33:03.697677 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:33:03.698740 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init ecommerce_dbt', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:33:03.819435 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Admin\.dbt
+[0m11:33:03.828367 [debug] [MainThread]: Starter project path: C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m11:33:03.864885 [info ] [MainThread]: 
+Your new dbt project "ecommerce_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:33:03.867264 [info ] [MainThread]: Setting up your profile.
+[0m11:33:14.252436 [info ] [MainThread]: Profile ecommerce_dbt written to C:\Users\Admin\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m11:33:14.254012 [debug] [MainThread]: Command `dbt init` succeeded at 11:33:14.253874 after 10.89 seconds
+[0m11:33:14.254370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223EB66DBA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E9369250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223EB6E5AE0>]}
+[0m11:33:14.254740 [debug] [MainThread]: Flushing usage events
+[0m11:33:15.575004 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:23:43.785828 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216730DEF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002166FAA6D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216752CBED0>]}
+
+
+============================== 16:23:43.895111 | 2c0bcda8-d181-4e51-a23e-27de5506e569 ==============================
+[0m16:23:43.895111 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:23:43.896278 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:23:43.983847 [info ] [MainThread]: dbt version: 1.11.11
+[0m16:23:43.984527 [info ] [MainThread]: python version: 3.13.2
+[0m16:23:43.985217 [info ] [MainThread]: python path: C:\Users\Admin\AppData\Local\Programs\Python\Python313\python.exe
+[0m16:23:43.985768 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m16:23:44.469720 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m16:23:44.470336 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m16:23:44.470941 [info ] [MainThread]: Using dbt_project.yml file at D:\ecommerce_pipeline\dbt_project.yml
+[0m16:23:44.510356 [info ] [MainThread]: adapter type: duckdb
+[0m16:23:44.511155 [info ] [MainThread]: adapter version: 1.10.1
+[0m16:23:44.511909 [info ] [MainThread]: Configuration:
+[0m16:23:44.512501 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:23:44.513032 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m16:23:44.513559 [info ] [MainThread]: Required dependencies:
+[0m16:23:44.514182 [debug] [MainThread]: Executing "git --help"
+[0m16:23:44.798766 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:23:44.799208 [debug] [MainThread]: STDERR: "b''"
+[0m16:23:44.799496 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:23:44.800052 [info ] [MainThread]: Connection:
+[0m16:23:44.800735 [info ] [MainThread]:   database: dev
+[0m16:23:44.801369 [info ] [MainThread]:   schema: main
+[0m16:23:44.802030 [info ] [MainThread]:   path: dev.duckdb
+[0m16:23:44.802671 [info ] [MainThread]:   config_options: None
+[0m16:23:44.803247 [info ] [MainThread]:   extensions: None
+[0m16:23:44.803869 [info ] [MainThread]:   settings: {}
+[0m16:23:44.804391 [info ] [MainThread]:   external_root: .
+[0m16:23:44.805005 [info ] [MainThread]:   use_credential_provider: None
+[0m16:23:44.805734 [info ] [MainThread]:   attach: None
+[0m16:23:44.806653 [info ] [MainThread]:   filesystems: None
+[0m16:23:44.807714 [info ] [MainThread]:   remote: None
+[0m16:23:44.808465 [info ] [MainThread]:   plugins: None
+[0m16:23:44.809254 [info ] [MainThread]:   disable_transactions: False
+[0m16:23:44.810203 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m16:23:45.163868 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m16:23:47.156850 [debug] [MainThread]: Using duckdb connection "debug"
+[0m16:23:47.157289 [debug] [MainThread]: On debug: select 1 as id
+[0m16:23:47.157582 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:23:47.241206 [debug] [MainThread]: SQL status: OK in 0.084 seconds
+[0m16:23:47.242205 [debug] [MainThread]: On debug: Close
+[0m16:23:47.243175 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:23:47.244046 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:23:47.244825 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\ecommerce_pipeline\dbt_project.yml> not found
+
+[0m16:23:47.246351 [debug] [MainThread]: Command `dbt debug` failed at 16:23:47.246225 after 3.67 seconds
+[0m16:23:47.246685 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m16:23:47.247021 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216754EB820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002167552B530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002167539A140>]}
+[0m16:23:47.247399 [debug] [MainThread]: Flushing usage events
+[0m16:23:48.588226 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:26:06.750527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D9267EF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D8F076D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D9486BED0>]}
+
+
+============================== 16:26:06.859408 | f2694fc2-b104-4746-9d46-17df7544e943 ==============================
+[0m16:26:06.859408 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:26:06.860455 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'invocation_command': 'dbt debug --config-dir', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:26:06.899490 [info ] [MainThread]: To view your profiles.yml file, run:
+
+start C:\Users\Admin\.dbt
+[0m16:26:06.900924 [debug] [MainThread]: Command `dbt debug` succeeded at 16:26:06.900784 after 0.29 seconds
+[0m16:26:06.901283 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D948BD0F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D948C4EF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023D93756250>]}
+[0m16:26:06.901658 [debug] [MainThread]: Flushing usage events
+[0m16:26:08.273442 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:27:04.934519 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C60518EF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C601BB6D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C60737BED0>]}
+
+
+============================== 17:27:05.056363 | 1d8f3228-5726-4b4d-8a93-d7add084c7a7 ==============================
+[0m17:27:05.056363 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:27:05.069635 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'invocation_command': 'dbt ls', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:27:05.070684 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\ecommerce_pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:27:05.073283 [debug] [MainThread]: Command `dbt ls` failed at 17:27:05.072993 after 0.31 seconds
+[0m17:27:05.073750 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6073C4E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6073D5010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C606266140>]}
+[0m17:27:05.074127 [debug] [MainThread]: Flushing usage events
+[0m17:27:06.496817 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:27:29.545684 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273E9CFEF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273EBF6FD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273EBF6FB10>]}
+
+
+============================== 17:27:29.549633 | a04a9256-af51-4681-a883-ac126f314041 ==============================
+[0m17:27:29.549633 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:27:29.550353 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt compile --select stg_orders', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:27:29.550841 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\ecommerce_pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:27:29.552077 [debug] [MainThread]: Command `dbt compile` failed at 17:27:29.551951 after 0.12 seconds
+[0m17:27:29.552436 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273EBF71CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273EBF98DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000273EADD7DF0>]}
+[0m17:27:29.552807 [debug] [MainThread]: Flushing usage events
+[0m17:27:30.792147 [debug] [MainThread]: An error was encountered while trying to flush usage events

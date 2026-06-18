@@ -1,0 +1,30 @@
+# DuckDB Local Database files
+*.db
+*.db.wal
+ecommerce.db
+
+# dbt directories
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/package-lock.yml
+
+# Python environments & compilation
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+.bruin.yml
+logs/queries
+.env
+
+# Airflow files
+# airflow.cfg
+# airflow.db*
+# standalone_admin_password.txt
+# simple_auth_manager_passwords.json*
+# logs/

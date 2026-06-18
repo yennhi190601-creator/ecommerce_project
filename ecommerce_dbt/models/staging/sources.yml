@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Raw Olist e-commerce dataset loaded from CSVs"
+    tables:
+      - name: raw_customers
+        description: "Customer registration data including postal codes and cities"
+      - name: raw_geolocation
+        description: "Geolocation data mapping zip code prefixes to latitude/longitude coordinates"
+      - name: raw_order_items
+        description: "Items contained within each order including prices and freight costs"
+      - name: raw_order_payments
+        description: "Payment details for each order including payment method and installments"
+      - name: raw_order_reviews
+        description: "Customer feedback and scores for orders"
+      - name: raw_orders
+        description: "Core order log containing statuses and processing dates"
+      - name: raw_products
+        description: "Product catalog including dimensions and category names in Portuguese"
+      - name: raw_sellers
+        description: "Seller registration details including location"
+      - name: raw_category_translation
+        description: "Translation table from Portuguese category names to English"
