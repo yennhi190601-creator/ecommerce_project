@@ -13,3 +13,8 @@ dbt-duckdb>=1.10.0
 # python-dotenv>=1.0.0
 sqlfluff>=3.0.0
 sqlfluff-templater-dbt>=3.0.0
+
+# Data analysis
+pandas
+numpy
+pyarrow
