@@ -2,7 +2,7 @@
 
 This repository contains a modern data warehouse (DWH) and analytics platform designed for the **Olist Brazilian E-Commerce Dataset** (over 1M+ rows of customers, items, reviews, and geo coordinates). 
 
-It implements a complete end-to-end ELT pipeline using **DuckDB** as the local OLAP database, **dbt Core** for Kimball dimensional transformations.
+It implements a complete end-to-end ELT pipeline using **DuckDB** as the local OLAP database, **dbt Core** for Kimball dimensional transformations, Prefect for orchestrating task groups.
 
 ---
 
@@ -10,6 +10,7 @@ It implements a complete end-to-end ELT pipeline using **DuckDB** as the local O
 
 * **Storage & Query Engine**: **DuckDB** (`ecommerce.db`) - extremely fast vectorized local columnar database.
 * **Transformation**: **dbt Core** (`dbt-duckdb` adapter) - modular SQL compiling, dependency graphs, and documentation.
+* ** Orchestration **: **Prefect** - schedules the python ingestion and compiles dbt projects dynamically into Prefect tasks.
 * **Validation & Lineage**: **Bruin CLI** - fast validation of sql syntax, query rendering, and local connections.
 * **Formatting & Quality**: **SQLFluff** - SQL linter to enforce style guides.
 * **Package Management**: **uv** - Astral's lightning-fast Rust-based Python packaging tool.
