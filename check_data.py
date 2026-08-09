@@ -1,3 +1,17 @@
+## List tất cả các cột trong mỗi file csv trong thư mục dataset
+import os
+import pandas as pd
+
+for file in os.listdir("dataset"):
+    if file.endswith(".csv"):
+        path = os.path.join("dataset", file)
+
+        df = pd.read_csv(path, nrows=0)  
+
+        print(f"\n📄 {file}")
+        for col in df.columns:
+            print(f"  - {col}")
+
 # import duckdb
 # from tabulate import tabulate
 
@@ -31,16 +45,3 @@
 
 # print(pd.DataFrame(summary))
 
-## List tất cả các cột trong mỗi file csv trong thư mục dataset
-import os
-import pandas as pd
-
-for file in os.listdir("dataset"):
-    if file.endswith(".csv"):
-        path = os.path.join("dataset", file)
-
-        df = pd.read_csv(path, nrows=0)  # chỉ đọc header, rất nhanh
-
-        print(f"\n📄 {file}")
-        for col in df.columns:
-            print(f"  - {col}")

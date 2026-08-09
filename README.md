@@ -24,7 +24,7 @@ ecommerce_pipeline/
 ├── .gitignore                  # Git exclusions for db, target, logs
 ├── requirements.txt            # Python dependencies (dbt, duckdb, airflow, cosmos)
 ├── README.md                   # Project overview & documentation
-├── dataset/                    # Raw Olist CSV files
+├── dataset/                    # Raw CSV files
 ├── ingestion/
 │   └── ingest.py               # Vectorized Python script to load CSVs into DuckDB
 ├── ecommerce_dbt/              # dbt Project root
@@ -35,10 +35,18 @@ ecommerce_pipeline/
 │       ├── staging/            # Staging views (1:1 maps, type casting, renaming)
 │       ├── intermediate/       # Intermediate views (payment and review rollups, joins)
 │       └── marts/              # Star Schema analytics tables (dim_ & fct_)
+|── orchestraion/
+│   └── prefect.py              # Orchestration
 └── ecommerce.db/  
+└── images/   
 └── dashboard/                 
     
 ```
+---
+
+## 🚀 Overview dataset
+![Overview dataset](images/image.png)
+
 ---
 ## 📊 Analytical Dimensional Model
 
