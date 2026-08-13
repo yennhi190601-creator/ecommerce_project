@@ -21,3 +21,7 @@ __pycache__/
 .bruin.yml
 logs/queries
 .env
+logs/
+target/
+dbt_packages/
+.env

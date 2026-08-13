@@ -1,8 +1,8 @@
-# 🛒 E-Commerce Data Warehouse & Analytics Platform
+# 🛒 E-Commerce Pipeline end to end
 
 This repository contains a modern data warehouse (DWH) and analytics platform designed for the **Olist Brazilian E-Commerce Dataset** (over 1M+ rows of customers, items, reviews, and geo coordinates). 
 
-It implements a complete end-to-end ELT pipeline using **DuckDB** as the local OLAP database, **dbt Core** for Kimball dimensional transformations, Prefect for orchestrating task groups.
+It implements a complete end-to-end ELT pipeline using **DuckDB** as the local OLAP database, **dbt Core** for Kimball dimensional transformations, **Prefect** for orchestrating task groups.
 
 ---
 
@@ -10,10 +10,7 @@ It implements a complete end-to-end ELT pipeline using **DuckDB** as the local O
 
 * **Storage & Query Engine**: **DuckDB** (`ecommerce.db`) - extremely fast vectorized local columnar database.
 * **Transformation**: **dbt Core** (`dbt-duckdb` adapter) - modular SQL compiling, dependency graphs, and documentation.
-* ** Orchestration **: **Prefect** - schedules the python ingestion and compiles dbt projects dynamically into Prefect tasks.
-* **Validation & Lineage**: **Bruin CLI** - fast validation of sql syntax, query rendering, and local connections.
-* **Formatting & Quality**: **SQLFluff** - SQL linter to enforce style guides.
-* **Package Management**: **uv** - Astral's lightning-fast Rust-based Python packaging tool.
+* **Orchestration**: **Prefect** - schedules the python ingestion and compiles dbt projects dynamically into Prefect tasks.
 
 ---
 
@@ -22,22 +19,22 @@ It implements a complete end-to-end ELT pipeline using **DuckDB** as the local O
 ```
 
 ecommerce_pipeline/
-├── .gitignore                  # Git exclusions for db, target, logs
-├── requirements.txt            # Python dependencies (dbt, duckdb, airflow, cosmos)
-├── README.md                   # Project overview & documentation
-├── dataset/                    # Raw CSV files
+├── .gitignore                  
+├── requirements.txt            
+├── README.md                   
+├── dataset/                    
 ├── ingestion/
-│   └── ingest.py               # Vectorized Python script to load CSVs into DuckDB
-├── ecommerce_dbt/              # dbt Project root
-│   ├── dbt_project.yml         # dbt settings (staging, intermediate, marts schemas)
-│   ├── profiles.yml            # DuckDB adapter configurations
-│   ├── packages.yml            # dbt dependencies (dbt_utils)
+│   └── ingest.py               
+├── ecommerce_dbt/              
+│   ├── dbt_project.yml         
+│   ├── profiles.yml            
+│   ├── packages.yml            
 │   └── models/
-│       ├── staging/            # Staging views (1:1 maps, type casting, renaming)
-│       ├── intermediate/       # Intermediate views (payment and review rollups, joins)
-│       └── marts/              # Star Schema analytics tables (dim_ & fct_)
+│       ├── staging/            
+│       ├── intermediate/       
+│       └── marts/              
 |── orchestraion/
-│   └── prefect.py              # Orchestration
+│   └── prefect.py             
 └── ecommerce.db/  
 └── images/   
 └── dashboard/                 
@@ -52,12 +49,12 @@ ecommerce_pipeline/
 ## 📊 Analytical Dimensional Model
 
 The pipeline maps the Olist database to a clean Star Schema:
-* **`dim_customers`**: Deduplicated geographic demographics (State, City, coordinates) mapped to customer accounts.
-* **`dim_products`**: Product dimensions translated to English category labels.
-* **`dim_sellers`**: Seller records supplemented with geolocation coordinates.
-* **`fct_orders`**: Grain at the order level, summing totals, payment divisions, review rankings, and shipping delays.
+* **`dim_customers`**: 
+* **`dim_products`**: 
+* **`dim_sellers`**: 
+* **`dim_date`**: 
+* **`fct_orders`**: 
 * **`fct_order_items`**: Grain at the order line-item level.
-* **`fct_monthly_kpis`**: Monthly financial, traffic, and rating aggregation matrix.
 
 ---
 

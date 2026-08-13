@@ -7,15 +7,15 @@ customers as (
 ),
 
 items as (
-    select * from {{ ref('int_order_items_aggregated') }}
+    select * from {{ ref('int_order_items') }}
 ),
 
 payments as (
-    select * from {{ ref('int_orders_payments_aggregated') }}
+    select * from {{ ref('int_orders_payments') }}
 ),
 
 reviews as (
-    select * from {{ ref('int_orders_reviews_aggregated') }}
+    select * from {{ ref('int_orders_reviews') }}
 )
 
 select
